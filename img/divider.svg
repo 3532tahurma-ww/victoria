@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260" height="28" viewBox="0 0 260 28">
+  <defs>
+    <g id="s">
+      <path d="M144 14C156 2 172 4 172 13 172 20 162 20 163 14M172 13C182 13 192 14 252 14" fill="none" stroke="#80602c" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M178 12C183 5 190 4 196 6 192 12 186 14 178 12ZM178 15C183 22 190 23 196 21 192 16 186 14 178 15Z" fill="#80602c"/>
+      <circle cx="254" cy="14" r="2.4" fill="#80602c"/>
+    </g>
+  </defs>
+  <path d="M130 3 141 14 130 25 119 14Z" fill="#7a1f2b"/>
+  <use xlink:href="#s"/>
+  <use xlink:href="#s" transform="translate(260)scale(-1 1)"/>
+</svg>

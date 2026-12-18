@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="112" height="168" viewBox="0 0 96 144">
+  <defs>
+    <g id="m" fill="#1d4032">
+      <path d="M0-26C9-15 9-5 0 4-9-5-9-15 0-26Z"/>
+      <path d="M3 6C8-6 18-12 25-11 25-1 16 8 3 10ZM-3 6C-8-6-18-12-25-11-25-1-16 8-3 10Z"/>
+      <path d="M3 13C11 8 20 11 22 18 14 23 7 20 3 13ZM-3 13C-11 8-20 11-22 18-14 23-7 20-3 13Z"/>
+      <path d="M-1.5 8H1.5L.8 34H-.8Z"/>
+      <circle cy="-31" r="2"/><circle cx="29" cy="-14" r="1.6"/><circle cx="-29" cy="-14" r="1.6"/>
+    </g>
+  </defs>
+  <rect width="96" height="144" fill="#12291f"/>
+  <path d="M48 0C48 36 0 36 0 72S48 108 48 144M48 0C48 36 96 36 96 72S48 108 48 144" fill="none" stroke="#1d4032" stroke-width="2.5"/>
+  <use xlink:href="#m" x="48" y="72"/>
+  <use xlink:href="#m"/><use xlink:href="#m" x="96"/>
+  <use xlink:href="#m" y="144"/><use xlink:href="#m" x="96" y="144"/>
+</svg>

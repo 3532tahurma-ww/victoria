@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <g id="c" fill="none" stroke="#80602c" stroke-linecap="round">
+      <path d="M60 8H8V60" stroke-width="4" stroke-linecap="butt" stroke-linejoin="miter"/>
+      <path d="M60 17H42C27 17 24 31 33 34 41 36 44 27 37 26M17 60V42C17 27 31 24 34 33 36 41 27 44 26 37" stroke-width="1.8"/>
+      <path d="M15 15C26 15 33 22 35 35 22 33 15 26 15 15Z" fill="#7a1f2b" stroke="none"/>
+      <path d="M50 22C55 22 58 25 58 30 52 30 50 27 50 22ZM22 50C22 55 25 58 30 58 30 52 27 50 22 50Z" fill="#80602c" stroke="none"/>
+    </g>
+  </defs>
+  <path d="M60 8H180M60 232H180M8 60V180M232 60V180" stroke="#80602c" stroke-width="4"/>
+  <path d="M60 17H180M60 223H180M17 60V180M223 60V180" stroke="#80602c" stroke-width="1.8"/>
+  <use xlink:href="#c"/>
+  <use xlink:href="#c" transform="translate(240)scale(-1 1)"/>
+  <use xlink:href="#c" transform="translate(0 240)scale(1 -1)"/>
+  <use xlink:href="#c" transform="translate(240 240)scale(-1)"/>
+</svg>

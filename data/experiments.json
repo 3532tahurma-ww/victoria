@@ -1,0 +1,20 @@
+[
+  {
+    "id": "satin-alma",
+    "title": "Satın alma sistemi",
+    "status": "active",
+    "goal": "Bir ödemenin tıklamadan teslimata kadar hangi adımlardan geçtiğini ve nerelerde bozulabileceğini görmek.",
+    "demos": ["payment-sim", "payment-iyzico"],
+    "stages": [
+      { "title": "1. Simülasyon", "status": "done", "text": "Akışı gerçek ödeme olmadan, farklı senaryolarla denemek." },
+      { "title": "2. iyzico sandbox", "status": "done", "text": "Test kartıyla gerçek API akışını çalıştırmak. Gizli anahtar, bilgisayarda çalışan yerel sunucuda duracak." },
+      { "title": "3. Abonelik", "status": "planned", "text": "Yenileme, iptal ve webhook akışını denemek." }
+    ],
+    "learned": [
+      "Fiyatı tarayıcı değil, sunucu belirlemeli.",
+      "Siteye geri dönüş ödeme kanıtı değildir; sonuç her zaman iyzico'ya sorulmalı.",
+      "Aynı bildirim iki kez gelse bile erişim bir kez verilmeli.",
+      "Gizli anahtar sitede veya GitHub'da değil, yalnızca sunucuda durmalı."
+    ]
+  }
+]

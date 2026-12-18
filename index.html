@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Victoria : Gelişim ve İlerleme</title>
+  <meta name="description" content="Uygulamalar, deneyler ve gelişim günlüğü.">
+  <meta name="theme-color" content="#12291f">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#/">
+      <img src="icons/icon.svg" alt="" width="36" height="36">
+      <span><strong>Victoria</strong><small>Gelişim ve İlerleme</small></span>
+    </a>
+    <button id="install" class="btn small" type="button" hidden>Uygulamayı kur</button>
+  </header>
+
+  <nav class="tabs" aria-label="Bölümler">
+    <a href="#/" data-tab="home">Ana sayfa</a>
+    <a href="#/apps" data-tab="apps">Uygulamalar</a>
+    <a href="#/experiments" data-tab="experiments">Deneyler</a>
+    <a href="#/journal" data-tab="journal">Gelişim</a>
+  </nav>
+
+  <p id="offline" class="offline" role="status" hidden>Çevrimdışısın. Kayıtlı içerik gösteriliyor, indirmeler çalışmaz.</p>
+  <main id="view" tabindex="-1"></main>
+  <noscript>Bu uygulama için JavaScript gerekli.</noscript>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
