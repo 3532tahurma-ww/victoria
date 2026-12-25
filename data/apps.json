@@ -1,5 +1,20 @@
 [
   {
+    "id": "diego",
+    "name": "Diego",
+    "summary": "Kendi Instagram hesapların için gelen kutusu, otomatik cevap ve takip listesi.",
+    "description": "Bilgisayarında çalışır ve Instagram'ın resmî API'sini kullanır. Mesajları ve yorumları düzenli olarak kontrol eder, belirlediğin kurallara göre otomatik cevap verir. Cevaplar, karşı tarafın son mesajından sonraki 24 saat içinde gönderilebilir. Mesajlar ve erişim token'ları bilgisayarında şifrelenmeden saklanır; data klasörünü kimseyle paylaşma.",
+    "platform": "Windows",
+    "version": "0.1.0",
+    "size": "46 KB",
+    "date": "2026-12-25",
+    "icon": "",
+    "screenshots": [],
+    "notes": [],
+    "requirements": ["Node.js 22.18 veya üstü", "Meta geliştirici hesabı ve Instagram erişim token'ı", "İlk açılışta gerekli paketler için internet", "Başlatmak için baslat.bat"],
+    "downloadUrl": ""
+  },
+  {
     "id": "tareque-apk-collector",
     "name": "Tareque APK Collector",
     "summary": "USB ile bağlı Android cihazdaki uygulamaları APK olarak bilgisayara alır.",
